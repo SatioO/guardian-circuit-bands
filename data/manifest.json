@@ -1,12 +1,12 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-15T10:10:30.885Z",
+  "generatedAt": "2026-12-16T06:00:44.393Z",
   "windowStart": "2023-06-27",
-  "latestDate": "2026-12-14",
+  "latestDate": "2026-12-15",
   "full": {
     "path": "full.ndjson.gz",
-    "sha256": "4bd249c2e1523c8c03015346e9f60d5fc32b608e08a7d0865d63100bc7bde334",
-    "commit": "bfb7201d29a05617117a9db391c681d52a5e0215"
+    "sha256": "13d5c19dc7868451aaa9115ad322f4bc8e9ff7eb9dd5dc424b60fd70eec14a8b",
+    "commit": "12fb0114daf3a6dc03744a891d90f80ba3e0a349"
   },
   "deltas": []
 }
